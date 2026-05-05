@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+.container {
+  max-width: 700px;
+  margin: 70px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+
+.slot {
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin: 5px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  list-style: none;
+}
+
+.slot:hover {
+  background-color: #eaeaea;
+}
+
+.appointment-list li {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  list-style: none;
+}
+
+.appointment {
+  display: flex;
+  width: auto;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.cancel-button {
+  width: 20%;
+  margin-left: 30px;
+  padding: px;
+  background-color: rgb(203, 38, 38);
+}
+
